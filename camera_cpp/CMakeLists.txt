@@ -10,7 +10,7 @@ endif()
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
-  add_compile_options(-Wall -Wextra -Wpedantic)
+  add_compile_options(-Wall -Wextra -Wpedantic -Wno-deprecated-declarations) # No deprecated declarations because HIGH_DENSITY is deprecated in depthai 2.30.0, but it's what we need
 endif()
 
 find_package(ament_cmake REQUIRED)

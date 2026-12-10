@@ -25,11 +25,12 @@ _CS_CAMERAS = [
     {"topic": "/ROVER/feed_camera_cs_top",         "port": 5008},
     {"topic": "/ROVER/feed_camera_cs_right_steer", "port": 5010},
     {"topic": "/ROVER/feed_camera_cs_left_steer",  "port": 5012},
+    ## Microcope is 5014
     {"topic": "/ROVER/feed_camera_cs_drill_inside", "port": 5016},
 ]
 
 _HD_CAMERAS = [
-    {"topic": "/ROVER/feed_camera_hd_0", "port": 5013}]
+    {"topic": "/ROVER/feed_camera_hd_0", "port": 5018}]
 
 CAM_FPS = 15
 CAM_BITRATE_KBPS = 800

@@ -35,11 +35,12 @@ static const std::vector<CameraEntry> _CS_CAMERAS = {
   {"/ROVER/feed_camera_cs_top", 5008},
   {"/ROVER/feed_camera_cs_right_steer", 5010},
   {"/ROVER/feed_camera_cs_left_steer", 5012},
+  // Microscrope is 5014
   {"/ROVER/feed_camera_cs_drill_inside", 5016},
 };
 
 static const std::vector<CameraEntry> _HD_CAMERAS = {
-  {"/ROVER/feed_camera_hd_0", 5013}};
+  {"/ROVER/feed_camera_hd_0", 5018}};
 
 static const int CAM_FPS = 15;
 static const int CAM_BITRATE_KBPS = 800;
